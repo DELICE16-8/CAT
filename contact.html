@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Le Grand Garden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Bar (Same as before) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-green-800">Le Grand Garden</a>
+                    <p class="text-xs text-gray-500 -mt-1">Luxury Hotel & Resort</p>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-green-700 transition">Home</a>
+                    <a href="rooms.html" class="text-gray-700 hover:text-green-700 transition">Rooms</a>
+                    <a href="amenities.html" class="text-gray-700 hover:text-green-700 transition">Amenities</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-green-700 transition">Gallery</a>
+                    <a href="contact.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="guest.html" class="text-gray-600 hover:text-green-700">
+                        <i class="fas fa-user text-xl"></i>
+                    </a>
+                    <a href="login.html" class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800 transition text-sm font-semibold">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="bg-green-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-bold mb-2">Contact Us</h1>
+            <p class="text-green-100">We're here to help you plan your perfect stay</p>
+        </div>
+    </div>
+
+    <!-- Contact Information -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-map-marker-alt text-green-700 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Address</h3>
+                <p class="text-gray-600">KK150 Street<br>KIGALI CITY, PC 12345</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-phone-alt text-green-700 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Phone</h3>
+                <p class="text-gray-600">Reservations: +250783018731<br>Front Desk: +250785538421</p>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg p-6 text-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-envelope text-green-700 text-2xl"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-2">Email</h3>
+                <p class="text-gray-600">info@legrandgarden.com<br>reservations@legrandgarden.com</p>
+            </div>
+        </div>
+
+        <!-- Contact Form and Map -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <!-- Contact Form -->
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h3 class="text-2xl font-bold mb-6">Send us a Message</h3>
+                <form>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Your Name</label>
+                        <input type="text" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Email Address</label>
+                        <input type="email" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Phone Number</label>
+                        <input type="tel" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500">
+                    </div>
+                    <div class="mb-4">
+                        <label class="block text-gray-700 font-semibold mb-2">Message</label>
+                        <textarea rows="5" class="w-full border rounded-lg p-3 focus:ring-2 focus:ring-green-500 focus:border-green-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-green-700 text-white px-6 py-3 rounded-lg hover:bg-green-800 transition font-semibold">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Map -->
+            <div class="bg-white rounded-xl shadow-lg p-8">
+                <h3 class="text-2xl font-bold mb-6">Find Us Here</h3>
+                <div class="bg-gray-200 h-96 rounded-lg flex items-center justify-center">
+                    <div class="text-center">
+                        <i class="fas fa-map-marked-alt text-6xl text-gray-400 mb-4"></i>
+                        <p class="text-gray-600">Interactive Map</p>
+                        <p class="text-sm text-gray-500">KK150 Street, KIGALI City</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <div class="mt-16">
+            <h3 class="text-2xl font-bold mb-8 text-center">Frequently Asked Questions</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h4 class="font-bold mb-2">What time is check-in/check-out?</h4>
+                    <p class="text-gray-600">Check-in is from 3:00 PM, and check-out is until 11:00 AM. Early check-in and late check-out may be available upon request.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h4 class="font-bold mb-2">Do you offer airport transportation?</h4>
+                    <p class="text-gray-600">Yes, we offer airport shuttle service. Please contact our concierge to arrange pickup.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h4 class="font-bold mb-2">Is parking available?</h4>
+                    <p class="text-gray-600">Yes, we offer complimentary valet parking for all guests.</p>
+                </div>
+                <div class="bg-white rounded-lg shadow p-6">
+                    <h4 class="font-bold mb-2">Are pets allowed?</h4>
+                    <p class="text-gray-600">Yes, we are a pet-friendly hotel. Please inform us in advance about your furry friends.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-xl font-bold mb-4">Le Grand Garden</h5>
+                    <p class="text-gray-400">Luxury hotel offering exceptional comfort and service in a beautiful garden setting.</p>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Quick Links</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white">Home</a></li>
+                        <li><a href="rooms.html" class="hover:text-white">Rooms</a></li>
+                        <li><a href="gallery.html" class="hover:text-white">Gallery</a></li>
+                        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Contact Info</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> KK150 Street, KIGALI City</li>
+                        <li><i class="fas fa-phone mr-2"></i> +250795078630</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@legrandgarden.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Follow Us</h6>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Le Grand Garden. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

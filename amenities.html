@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Amenities - Le Grand Garden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Bar (Same as before) -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-green-800">Le Grand Garden</a>
+                    <p class="text-xs text-gray-500 -mt-1">Luxury Hotel & Resort</p>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-green-700 transition">Home</a>
+                    <a href="rooms.html" class="text-gray-700 hover:text-green-700 transition">Rooms</a>
+                    <a href="amenities.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1">Amenities</a>
+                    <a href="gallery.html" class="text-gray-700 hover:text-green-700 transition">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-green-700 transition">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="guest.html" class="text-gray-600 hover:text-green-700">
+                        <i class="fas fa-user text-xl"></i>
+                    </a>
+                    <a href="login.html" class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800 transition text-sm font-semibold">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="bg-green-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-bold mb-2">Hotel Amenities</h1>
+            <p class="text-green-100">Everything you need for a perfect stay</p>
+        </div>
+    </div>
+
+    <!-- Amenities Grid -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+        <!-- Swimming Pool -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div>
+                <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Swimming Pool" class="w-full h-96 object-cover rounded-lg shadow-lg">
+            </div>
+            <div class="flex flex-col justify-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-swimming-pool text-green-700 text-3xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Outdoor Swimming Pool</h3>
+                <p class="text-gray-600 mb-4">Take a dip in our magnificent outdoor pool surrounded by lush gardens. Enjoy the sun on our comfortable loungers or relax in the shaded cabanas.</p>
+                <ul class="space-y-2 text-gray-600">
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Heated pool (28°C year-round)</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Kids' pool section</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Poolside bar and service</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Towels and loungers provided</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Spa & Wellness -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="flex flex-col justify-center order-2 md:order-1">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-spa text-green-700 text-3xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Luxury Spa & Wellness</h3>
+                <p class="text-gray-600 mb-4">Rejuvenate your body and mind at our award-winning spa. Experience traditional and modern treatments performed by expert therapists.</p>
+                <ul class="space-y-2 text-gray-600">
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Massage therapies</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Facial treatments</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Sauna and steam room</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Relaxation lounge</li>
+                </ul>
+            </div>
+            <div class="order-1 md:order-2">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Spa" class="w-full h-96 object-cover rounded-lg shadow-lg">
+            </div>
+        </div>
+
+        <!-- Restaurant -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div>
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant" class="w-full h-96 object-cover rounded-lg shadow-lg">
+            </div>
+            <div class="flex flex-col justify-center">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-utensils text-green-700 text-3xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Fine Dining Restaurant</h3>
+                <p class="text-gray-600 mb-4">Indulge in culinary excellence at our signature restaurant. Our chefs create exquisite dishes using the finest local and international ingredients.</p>
+                <ul class="space-y-2 text-gray-600">
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Breakfast buffet</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> À la carte lunch and dinner</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Wine cellar with 200+ labels</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Outdoor terrace dining</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Fitness Center -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+            <div class="flex flex-col justify-center order-2 md:order-1">
+                <div class="bg-green-100 w-16 h-16 rounded-full flex items-center justify-center mb-4">
+                    <i class="fas fa-dumbbell text-green-700 text-3xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold mb-4">Fitness Center</h3>
+                <p class="text-gray-600 mb-4">Stay active during your vacation in our modern fitness center equipped with the latest technology and equipment.</p>
+                <ul class="space-y-2 text-gray-600">
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Cardio machines</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Weight training equipment</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Yoga studio</li>
+                    <li><i class="fas fa-check text-green-600 mr-2"></i> Personal trainers available</li>
+                </ul>
+            </div>
+            <div class="order-1 md:order-2">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fitness Center" class="w-full h-96 object-cover rounded-lg shadow-lg">
+            </div>
+        </div>
+
+        <!-- Amenities List -->
+        <div class="bg-white rounded-xl shadow-lg p-8 mt-12">
+            <h3 class="text-2xl font-bold mb-6 text-center">All Amenities at a Glance</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="text-center p-4">
+                    <i class="fas fa-wifi text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Free WiFi</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-parking text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Free Parking</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-concierge-bell text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">24/7 Concierge</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-plane text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Airport Shuttle</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-snowflake text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Air Conditioning</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-tv text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Smart TV</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-mug-hot text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Coffee Maker</p>
+                </div>
+                <div class="text-center p-4">
+                    <i class="fas fa-baby text-green-700 text-2xl mb-2"></i>
+                    <p class="font-semibold">Babysitting</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-xl font-bold mb-4">Le Grand Garden</h5>
+                    <p class="text-gray-400">Luxury hotel offering exceptional comfort and service in a beautiful garden setting.</p>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Quick Links</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white">Home</a></li>
+                        <li><a href="rooms.html" class="hover:text-white">Rooms</a></li>
+                        <li><a href="gallery.html" class="hover:text-white">Gallery</a></li>
+                        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Contact Info</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> KK150 Street, KIGALI City</li>
+                        <li><i class="fas fa-phone mr-2"></i> +250795078630</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@legrandgarden.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Follow Us</h6>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Le Grand Garden. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

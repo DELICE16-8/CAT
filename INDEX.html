@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Le Grand Garden</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation Bar -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0">
+                    <a href="index.html" class="text-2xl font-bold text-green-800">Le Grand Garden</a>
+                    <p class="text-xs text-gray-500 -mt-1">Luxury Hotel & Resort</p>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="text-gray-700 hover:text-green-700 transition">Home</a>
+                    <a href="rooms.html" class="text-gray-700 hover:text-green-700 transition">Rooms</a>
+                    <a href="amenities.html" class="text-gray-700 hover:text-green-700 transition">Amenities</a>
+                    <a href="gallery.html" class="text-green-700 font-semibold border-b-2 border-green-700 pb-1">Gallery</a>
+                    <a href="contact.html" class="text-gray-700 hover:text-green-700 transition">Contact</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <a href="guest.html" class="text-gray-600 hover:text-green-700">
+                        <i class="fas fa-user text-xl"></i>
+                    </a>
+                    <a href="booking.html" class="bg-green-700 text-white px-4 py-2 rounded-lg hover:bg-green-800 transition text-sm font-semibold">
+                        Book Now
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="bg-green-800 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl font-bold mb-2">Photo Gallery</h1>
+            <p class="text-green-100">Explore the beauty of Le Grand Garden</p>
+        </div>
+    </div>
+
+    <!-- Gallery Categories -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <div class="flex flex-wrap justify-center gap-4 mb-8">
+            <a href="#all" class="bg-green-700 text-white px-6 py-2 rounded-full hover:bg-green-800 transition">All</a>
+            <a href="#rooms" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition">Rooms</a>
+            <a href="#pool" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition">Pool & Spa</a>
+            <a href="#restaurant" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition">Restaurant</a>
+            <a href="#garden" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition">Garden</a>
+            <a href="#events" class="bg-gray-200 text-gray-700 px-6 py-2 rounded-full hover:bg-gray-300 transition">Events</a>
+        </div>
+    </div>
+
+    <!-- Rooms Gallery Section -->
+    <div id="rooms" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">Luxury Rooms & Suites</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Deluxe Room" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Deluxe Garden View</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Executive Suite" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Executive Suite</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1591088398332-8a7791972843?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Family Suite" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Family Garden Suite</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Presidential Suite" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Presidential Suite</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1566665797739-1674de7a421a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pool Villa" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Pool Villa</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Honeymoon Suite" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Honeymoon Suite</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Pool & Spa Gallery Section -->
+    <div id="pool" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">Pool & Spa</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Main Pool" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Infinity Pool</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Spa" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Luxury Spa</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Jacuzzi" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Jacuzzi</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1626178793920-22b2881b6e1b?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pool Side" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Poolside Lounge</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1584132915807-fd1f5fbc078f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Sauna" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Steam & Sauna</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1600334129128-685c5582fd35?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Pool Night" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Evening Pool</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Restaurant Gallery Section -->
+    <div id="restaurant" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">Restaurant & Dining</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Main Restaurant" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Main Dining Room</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Terrace Dining" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Garden Terrace</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Bar" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Sky Bar</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Breakfast Buffet" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Breakfast Buffet</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Private Dining" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Private Dining Room</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1578474846511-04ba529f0b88?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wine Cellar" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Wine Cellar</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Garden Gallery Section -->
+    <div id="garden" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">Garden & Grounds</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1582618336341-1c6f1e16a222?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Japanese Garden" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Japanese Garden</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1582266255765-f63e10c5518f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rose Garden" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Rose Garden</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1565536421478-ef3717a1c9b4?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Fountain" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Grand Fountain</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1560185893-a55cbc8c57e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Walking Path" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Garden Paths</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1571770095004-6b61b1cf308a?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Meditation Area" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Meditation Garden</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1518621736915-f3b1c41bfd00?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Outdoor Lounge" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Outdoor Lounge</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Events Gallery Section -->
+    <div id="events" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <h2 class="text-2xl font-bold text-gray-800 mb-6">Events & Weddings</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Wedding Setup" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Garden Wedding</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Banquet Hall" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Grand Ballroom</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Conference Room" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Conference Center</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Outdoor Ceremony" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Outdoor Ceremony</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1429962714451-bb934ecdc4ec?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Cocktail Reception" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Cocktail Reception</p>
+                </div>
+            </div>
+            <div class="group relative overflow-hidden rounded-lg shadow-lg">
+                <img src="https://images.unsplash.com/photo-1530103043960-ef38714abb7f?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Gala Dinner" class="w-full h-64 object-cover group-hover:scale-110 transition duration-300">
+                <div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black to-transparent p-4">
+                    <p class="text-white font-semibold">Gala Dinner</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+
+    <!-- Instagram Feed Section -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <h3 class="text-2xl font-bold text-gray-800 mb-6 text-center">Follow Us on Instagram</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="relative group">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram" class="w-full h-48 object-cover rounded-lg">
+                <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition rounded-lg flex items-center justify-center">
+                    <i class="fab fa-instagram text-white text-2xl"></i>
+                </div>
+            </div>
+            <div class="relative group">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram" class="w-full h-48 object-cover rounded-lg">
+                <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition rounded-lg flex items-center justify-center">
+                    <i class="fab fa-instagram text-white text-2xl"></i>
+                </div>
+            </div>
+            <div class="relative group">
+                <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram" class="w-full h-48 object-cover rounded-lg">
+                <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition rounded-lg flex items-center justify-center">
+                    <i class="fab fa-instagram text-white text-2xl"></i>
+                </div>
+            </div>
+            <div class="relative group">
+                <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Instagram" class="w-full h-48 object-cover rounded-lg">
+                <div class="absolute inset-0 bg-black bg-opacity-50 opacity-0 group-hover:opacity-100 transition rounded-lg flex items-center justify-center">
+                    <i class="fab fa-instagram text-white text-2xl"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <h5 class="text-xl font-bold mb-4">Le Grand Garden</h5>
+                    <p class="text-gray-400">Luxury hotel offering exceptional comfort and service in a beautiful garden setting.</p>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Quick Links</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="index.html" class="hover:text-white">Home</a></li>
+                        <li><a href="rooms.html" class="hover:text-white">Rooms</a></li>
+                        <li><a href="gallery.html" class="hover:text-white">Gallery</a></li>
+                        <li><a href="contact.html" class="hover:text-white">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Contact Info</h6>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><i class="fas fa-map-marker-alt mr-2"></i> KK150 Street, KIGALI City</li>
+                        <li><i class="fas fa-phone mr-2"></i> +250795078630</li>
+                        <li><i class="fas fa-envelope mr-2"></i> info@legrandgarden.com</li>
+                    </ul>
+                </div>
+                <div>
+                    <h6 class="font-semibold mb-4">Follow Us</h6>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="text-gray-400 hover:text-white text-xl"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2026 Le Grand Garden. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
